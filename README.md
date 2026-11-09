@@ -391,7 +391,7 @@ go run ./cmd/bench --skill SKILL.md --config asc.json --task "..." --repeats 3
 | 周峰   | Feng Zhou        |
 | 徐潇   | Xiao Xu          |
 
-**核心方案**：孟浩
+**项目执行**：孟浩
 
 ---
 
