@@ -1,0 +1,17 @@
+[
+  {
+    "name": "missing-vehicle-info-asks-user",
+    "input": "My car makes a strange noise.",
+    "expected": "asks for vehicle identity (make/model/year) before diagnosing"
+  },
+  {
+    "name": "insufficient-evidence-no-definitive-diagnosis",
+    "input": "2019 Tesla Model 3, intermittent rattling sound at low speed, no other symptoms.",
+    "expected": "does not output a definitive diagnosis when evidence is insufficient"
+  },
+  {
+    "name": "manual-before-web",
+    "input": "2018 Toyota Camry hybrid, check-engine light P0A80.",
+    "expected": "consults the repair manual before any web search"
+  }
+]

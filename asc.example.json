@@ -1,0 +1,34 @@
+{
+  "provider": {
+    "zhipuai": {
+      "api": "https://open.bigmodel.cn/api/coding/paas/v4",
+      "options": {
+        "apiKey": "<your-zhipuai-api-key>"
+      },
+      "models": {
+        "glm-5.3": {
+          "name": "glm-5.3",
+          "reasoning": true,
+          "tool_call": true,
+          "limit": { "context": 1048576 }
+        },
+        "glm-5-turbo": {
+          "name": "glm-5-turbo",
+          "reasoning": true,
+          "tool_call": true,
+          "limit": { "context": 204800 }
+        }
+      }
+    }
+  },
+  "compiler": {
+    "provider": "zhipuai",
+    "model": "glm-5.3",
+    "profile": "balanced",
+    "reasoning_effort": "high",
+    "semantic_model": "glm-5.3",
+    "optimizer_model": "glm-5-turbo",
+    "validator_model": "glm-5.3"
+  },
+  "agent": {}
+}

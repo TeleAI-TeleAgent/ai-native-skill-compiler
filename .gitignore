@@ -1,0 +1,10 @@
+.skill-compiler/
+dist/
+*.exe
+coverage.out
+.gocache/
+.demo/
+
+.bench/profile-*/
+.bench/
+testdata/
